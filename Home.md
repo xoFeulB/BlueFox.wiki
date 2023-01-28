@@ -1,1 +1,1 @@
-Welcome to the BlueFox wiki!
+![](https://raw.githubusercontent.com/LobeliaSecurity/BlueFox/main/media/SocialPreview.png)
