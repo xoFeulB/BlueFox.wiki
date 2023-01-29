@@ -24,7 +24,8 @@ then, drag-and-drop BlueFox folder to Chrome extensions page (<a href="chrome://
 Setting -> MatchURL -> RegExp  
 The debugger is enabled only for URLs that match the set value.  
 ※This setting is required if you want to take screenshots  
-![image](https://user-images.githubusercontent.com/31212444/215307214-189d78a1-f0a9-4a22-ba42-b4fd0fa86f4e.png)
+![image](https://user-images.githubusercontent.com/31212444/215307214-189d78a1-f0a9-4a22-ba42-b4fd0fa86f4e.png)  
+_function other than screenshots are available even if the status message indicates offline_  
 
 ## Usage
 Just drag-and-drop JSON file to page  
