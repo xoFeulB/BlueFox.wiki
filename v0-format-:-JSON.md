@@ -9,7 +9,7 @@
     "actions": [
         {
             "type": "set",
-            "target": "#target",
+            "target": "#target", ... selector document.querySelector(target)
             "property"(optional): {
                 dot separated property path (like ... style.color) : property value ... targetElement.style.color = property value
             }
@@ -19,7 +19,7 @@
         },
         {
             "type": "take", ... taken values can be download with type:save
-            "target": "#target",
+            "target": "#target", ... selector document.querySelector(target)
             "property"(optional): {
                 dot separated property path (like ... value) : property value ... stack targetElement.value to arrays like this ations array
             }
@@ -29,14 +29,14 @@
         },
         {
             "type": "eval",
-            "target": "#target",
+            "target": "#target", ... selector document.querySelector(target)
             "property"(optional): {
                 dot separated property path (like ... click) : property value ... just call targetElement.click(property value)
             }
         },
         {
             "type": "capture",
-            "target": "#target",
+            "target": "#target", ... selector document.querySelector(target)
             "fileName": "target_capture",
             "format"(optional): "jpeg" | "png" | "webp", ... default:jpeg
             "quality"(optional): 0~100 (jpeg only)       ... default:50
