@@ -5,6 +5,7 @@ https://www.lobeliasecurity.com/tic-tac-toe
 ![image](https://user-images.githubusercontent.com/31212444/215308820-0aafbf43-c609-42eb-8025-e55586845d56.png)
 
 ### 1.1 Make X player win and record the win/loss result message and take a screenshot
+#### 1.1.1 input (drag-and-drop) JSON
 ```JSON
 {
     "version": 0,
@@ -77,7 +78,7 @@ https://www.lobeliasecurity.com/tic-tac-toe
 }
 ```
 
-#### 1.1.1 Result
+#### 1.1.2 Result
 result.png:  
 ![image](https://user-images.githubusercontent.com/31212444/215309686-a6ca4865-e683-443f-8375-c4228d8bef6e.png)
 
