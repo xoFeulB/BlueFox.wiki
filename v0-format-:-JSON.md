@@ -28,7 +28,7 @@
             }
         },
         {
-            "type": "take", ... taken values can be download with type:save
+            "type": "eval",
             "target": "#target",
             "property"(optional): {
                 dot separated property path (like ... click) : property value ... just call targetElement.click(property value)
