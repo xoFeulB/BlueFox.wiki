@@ -28,3 +28,9 @@ The debugger is enabled only for URLs that match the set value.
 Just drag-and-drop JSON file to page  
 JSON format (v0):  
 https://github.com/LobeliaSecurity/BlueFox/wiki/v0-format-:-JSON
+
+## Example
+example using simple tic-tac-toe game  
+https://github.com/LobeliaSecurity/BlueFox/wiki/Example  
+![image](https://user-images.githubusercontent.com/31212444/215310777-88bf84e9-ee1e-4a11-a00c-1f774c6a4793.png)
+
