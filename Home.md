@@ -17,3 +17,12 @@ git clone https://github.com/LobeliaSecurity/BlueFox.git
 or Download ZIP this repo and export files.
 
 then, drag-and-drop BlueFox folder to Chrome extensions page (<a href="chrome://extensions/" target="_blank">chrome://extensions/</a>)
+
+## Setting
+Setting -> MatchURL -> RegExp  
+The debugger is enabled only for URLs that match the set value.  
+※This setting is required if you want to take screenshots  
+![image](https://user-images.githubusercontent.com/31212444/215307214-189d78a1-f0a9-4a22-ba42-b4fd0fa86f4e.png)
+
+## Usage
+Just drag-and-drop JSON file to page
