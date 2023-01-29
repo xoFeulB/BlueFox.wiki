@@ -4,7 +4,7 @@
     "version": 0,
     "sleep": 0, ...  sleep millisecond each actions before done.
     "dispatchEvents": [
-        "change" ... everything in the array : new Event("change") 
+        "change" ... everything in the array when type:set : new Event("change")
     ],
     "actions": [
         {
