@@ -1,6 +1,6 @@
 ## 1. tic-tac-toe
 
-https://www.lobeliasecurity.com/tic-tac-toe
+https://www.lobeliasecurity.com/BlueFox-Examples/tic-tac-toe
 
 ![image](https://user-images.githubusercontent.com/31212444/215308820-0aafbf43-c609-42eb-8025-e55586845d56.png)
 
