@@ -27,7 +27,7 @@ The debugger is enabled only for URLs that match the set value.
 ![image](https://user-images.githubusercontent.com/31212444/215307214-189d78a1-f0a9-4a22-ba42-b4fd0fa86f4e.png)  
 _function other than screenshots are available even if the status message indicates offline_  
 
-## Usage
+## Usage v0
 Just drag-and-drop JSON file to page  
 JSON format (v0):  
 https://github.com/LobeliaSecurity/BlueFox/wiki/v0-format-:-JSON
