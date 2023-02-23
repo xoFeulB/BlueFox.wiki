@@ -32,6 +32,13 @@ Just drag-and-drop JSON file to page
 JSON format (v0):  
 https://github.com/LobeliaSecurity/BlueFox/wiki/v0-format-:-JSON
 
+## Usage v1
+lunch devtool, web inspector (F12)  
+Just drag-and-drop JSON file to there  
+![image](https://user-images.githubusercontent.com/31212444/220876163-0d4e59b4-bf46-4ad5-9b7e-cfdbc40f6e82.png)
+JSON format (v0):  
+https://github.com/LobeliaSecurity/BlueFox/wiki/v0-format-:-JSON
+
 ## Example
 example using simple tic-tac-toe game  
 https://github.com/LobeliaSecurity/BlueFox/wiki/Example  
