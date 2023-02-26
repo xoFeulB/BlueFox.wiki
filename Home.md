@@ -20,7 +20,7 @@ DownloadZIP : https://github.com/LobeliaSecurity/BlueFox/archive/refs/heads/main
 
 then, drag-and-drop BlueFox folder to Chrome extensions page (<a href="chrome://extensions/" target="_blank">chrome://extensions/</a>)
 
-## Setting
+## Setting v0
 Setting -> MatchURL -> RegExp  
 The debugger is enabled only for URLs that match the set value.  
 ※This setting is required if you want to take screenshots  
