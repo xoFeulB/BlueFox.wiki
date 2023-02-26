@@ -33,8 +33,8 @@ JSON format (v0):
 https://github.com/LobeliaSecurity/BlueFox/wiki/v0-format-:-JSON
 
 ## Usage v1
-lunch devtool, web inspector (F12)  
-Just drag-and-drop JSON file to there  
+lunch devtool, web inspector (F12), find "^.,.^ BlueFox"![image](https://user-images.githubusercontent.com/31212444/221407872-ff2446da-64a1-4876-b22a-06e39623acb7.png) panel  
+Just drag-and-drop JSON file to here  
 ![image](https://user-images.githubusercontent.com/31212444/220876163-0d4e59b4-bf46-4ad5-9b7e-cfdbc40f6e82.png)
 JSON format (v0):  
 https://github.com/LobeliaSecurity/BlueFox/wiki/v0-format-:-JSON
