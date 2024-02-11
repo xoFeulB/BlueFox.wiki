@@ -1,1 +1,1 @@
-<div align="center">^.,.^ BlueFox (c) BlueFox.Tech-Team by Void Ark, inc.</div>
+<div align="center">^.,.^ BlueFox (c) BlueFoxEnterprise, Inc.</div>
