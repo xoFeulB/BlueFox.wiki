@@ -1,1 +1,1 @@
-<div align="center">^.,.^ BlueFox (c) BlueFoxEnterprise, Inc.</div>
+<div align="center">^.,.^ BlueFox (c) BlueFoxEnterprise</div>
